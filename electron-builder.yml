@@ -28,18 +28,33 @@ win:
     - target: portable
       arch:
         - x64
+    - target: nsis
+      arch:
+        - x64
   artifactName: Horvian-${version}-win-x64.${ext}
 
 portable:
   requestExecutionLevel: user
 
+nsis:
+  artifactName: Horvian-${version}-win-x64-setup.${ext}
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+
 linux:
   icon: build/icon.png
+  maintainer: Natrium11-sudo <359786130+Natrium11-sudo@users.noreply.github.com>
   category: Office
   synopsis: Local-first quest and focus tracker
   description: Horvian is a local-first desktop app for quests, weekly planning, calendar events and focus sessions. No account, no cloud, no telemetry.
   target:
     - target: AppImage
+      arch:
+        - x64
+    - target: deb
       arch:
         - x64
   desktop:
@@ -51,4 +66,7 @@ linux:
       StartupWMClass: Horvian
 
 appImage:
+  artifactName: Horvian-${version}-linux-x86_64.${ext}
+
+deb:
   artifactName: Horvian-${version}-linux-x86_64.${ext}
