@@ -10,12 +10,14 @@ No account. No cloud. No telemetry. Everything lives in one SQLite file on your 
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| Windows 10/11 (x64) | `Horvian-1.3.0-win-x64.exe` | Portable single executable. No installer, no admin rights; it unpacks to a temporary folder and starts. |
+| Windows 10/11 (x64) | `Horvian-1.3.0-win-x64-setup.exe` | **Installer** — Start menu entry, desktop shortcut and uninstall via *Apps & features*. Installs per user, no admin rights. |
+| Windows 10/11 (x64) | `Horvian-1.3.0-win-x64.exe` | Portable single executable. No installer; it unpacks to a temporary folder and starts. |
+| Linux (x86_64) | `Horvian-1.3.0-linux-x86_64.deb` | Install with `sudo apt install ./Horvian-1.3.0-linux-x86_64.deb` (Debian/Ubuntu). |
 | Linux (x86_64) | `Horvian-1.3.0-linux-x86_64.AppImage` | `chmod +x` the file and run it. Needs FUSE; without FUSE use `--appimage-extract-and-run`. |
 
-Both builds are unsigned. Windows SmartScreen may show "Unknown publisher" — choose **More info → Run anyway**. macOS is not built yet.
+All builds are unsigned. Windows SmartScreen may show "Unknown publisher" — choose **More info → Run anyway**. macOS is not built yet.
 
-Both files are built from this source and attached to the GitHub release; the local copies sit in `releases/`.
+All files are built from this source and attached to the GitHub release; the local copies sit in `releases/`.
 
 Verify your download against `SHA256SUMS.txt`:
 

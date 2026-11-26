@@ -6,8 +6,10 @@ First packaged release: a Windows portable executable and a Linux AppImage of th
 
 | Platform | File |
 | --- | --- |
-| Windows 10/11 (x64) | `Horvian-1.3.0-win-x64.exe` |
-| Linux (x86_64) | `Horvian-1.3.0-linux-x86_64.AppImage` |
+| Windows 10/11 (x64) — installer | `Horvian-1.3.0-win-x64-setup.exe` |
+| Windows 10/11 (x64) — portable | `Horvian-1.3.0-win-x64.exe` |
+| Linux (x86_64) — package | `Horvian-1.3.0-linux-x86_64.deb` |
+| Linux (x86_64) — portable | `Horvian-1.3.0-linux-x86_64.AppImage` |
 
 Check the files against `SHA256SUMS.txt`:
 
@@ -62,9 +64,15 @@ All screenshots are rendered from the real UI with demo data.
 
 ## Install
 
-**Windows:** run `Horvian-1.3.0-win-x64.exe`. It is portable and needs no installer or admin rights. The build is unsigned, so SmartScreen may warn — choose **More info → Run anyway**.
+**Windows:** run `Horvian-1.3.0-win-x64-setup.exe` for a real installation (Start menu, desktop shortcut, uninstall in *Apps & features*, per-user, no admin rights). Alternatively run `Horvian-1.3.0-win-x64.exe` as a portable app. Both builds are unsigned, so SmartScreen may warn — choose **More info → Run anyway**.
 
-**Linux:**
+**Linux (Debian/Ubuntu):**
+
+```bash
+sudo apt install ./Horvian-1.3.0-linux-x86_64.deb
+```
+
+**Linux (any distro, portable):**
 
 ```bash
 chmod +x Horvian-1.3.0-linux-x86_64.AppImage
