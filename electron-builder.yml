@@ -1,0 +1,54 @@
+appId: app.horvian.desktop
+productName: Horvian
+copyright: Copyright © 2026 Natrium11-sudo — CC BY-NC-SA 4.0
+
+directories:
+  output: dist
+  buildResources: build
+
+files:
+  - main.js
+  - preload.js
+  - package.json
+  - LICENSE
+  - renderer/**
+  - src/**
+  - assets/**
+
+asar: true
+compression: normal
+afterPack: build/afterPack.js
+
+win:
+  icon: build/icon.ico
+  # Icon and version metadata are written by build/afterPack.js via resedit,
+  # so Windows builds do not require Wine on Linux/macOS hosts.
+  signAndEditExecutable: false
+  target:
+    - target: portable
+      arch:
+        - x64
+  artifactName: Horvian-${version}-win-x64.${ext}
+
+portable:
+  requestExecutionLevel: user
+
+linux:
+  icon: build/icon.png
+  category: Office
+  synopsis: Local-first quest and focus tracker
+  description: Horvian is a local-first desktop app for quests, weekly planning, calendar events and focus sessions. No account, no cloud, no telemetry.
+  target:
+    - target: AppImage
+      arch:
+        - x64
+  desktop:
+    entry:
+      Name: Horvian
+      Comment: Make the hour count.
+      Categories: Office;ProjectManagement;
+      Keywords: quest;tasks;focus;time;timer;productivity;
+      StartupWMClass: Horvian
+
+appImage:
+  artifactName: Horvian-${version}-linux-x86_64.${ext}

@@ -1,0 +1,2 @@
+fdbecaec367126e59e5c2f1094bffb529423dd808bde16a350097915b73c6757  Horvian-1.3.0-win-x64.exe
+edefc8b7189de4939bd607d208dd184c4bdff4eb347190e53a5006cc1373b125  Horvian-1.3.0-linux-x86_64.AppImage

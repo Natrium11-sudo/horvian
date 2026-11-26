@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="horvian-lime" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e8ff9a"/>
+      <stop offset="1" stop-color="#8fd12f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="#0e100b"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#2a3020" stroke-width="26"/>
+  <path d="M256 106a150 150 0 0 1 129.9 225" fill="none" stroke="url(#horvian-lime)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M256 166v90l62 38" fill="none" stroke="url(#horvian-lime)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="14" fill="#e8ff9a"/>
+</svg>

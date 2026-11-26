@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+*.db
+*.db-wal
+*.db-shm
+
+# Built installers: upload them to the GitHub release, do not commit them.
+releases/
